@@ -400,3 +400,15 @@ footer {
   .navlinks { margin-left: 0; }
   .stage { min-height: 400px; }
 }
+
+/* English pages: a carved, inscription-like serif in place of Mincho. */
+html[lang="en"] .hero h1,
+html[lang="en"] .hero-statement,
+html[lang="en"] .story p,
+html[lang="en"] .section h2,
+html[lang="en"] .page h1 {
+  font-family: Optima, Candara, "Palatino Linotype", Palatino, Georgia, serif;
+}
+html[lang="en"] .hero h1 { letter-spacing: .01em; }
+html[lang="en"] .hero .latin { letter-spacing: .12em; }
+html[lang="en"] .story p { line-height: 1.85; }
